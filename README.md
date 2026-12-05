@@ -162,7 +162,9 @@ Engine or incompatible packed Q4 loader. Long-context performance requires targe
 unlocked autotuning are deferred; current integration and performance testing
 use the normal SM75 path.
 
-Source attribution and license boundaries are documented in [NOTICE](NOTICE).
+The original integration and host scheduling code are licensed under [Apache 2.0](LICENSE).
+The [project notice](NOTICE) attributes borrowed code and distinguishes the separate terms for
+pinned upstream sources, their dependencies, and the model weights.
 The local checks and unverified gates are recorded in [validation](docs/VALIDATION.md).
 The [complete Linux development build](docs/FULL_RUNTIME_BUILD.md) also passed
 for the patched SM75 runtime, including both linked candidate operations.
