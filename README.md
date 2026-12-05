@@ -40,6 +40,10 @@ The [packed Q6_K head experiment](docs/Q6_HEAD_EXPERIMENT_2026-11-01.md)
 preserves the unsuccessful default/tuned trials and their memory cost; it is
 disabled in normal launchers.
 
+## Compare only matching benchmark runs
+
+For a comparison, keep the model file/hash, context and prompt shape, hardware, driver and runtime flags the same; record the exact commit and experiment type. Separate native flags from the expert-kernel change: a graph-on result compared with graph-off is not a kernel-only result. Keep capacity configured, context actually exercised, and sustained throughput as three separate facts. Report **C (standalone NInfer) as not measured** for this exact model until comparable evidence exists; do not substitute D or a different checkpoint.
+
 ## What is implemented
 
 - Pinned PolyStrata integration patch and reproducible source preparation.
