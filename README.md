@@ -1,16 +1,16 @@
-# Sage-A1.5 Windows Unified Engine
+# Sage-A1.5 · Windows Unified Engine
 
-One Strata-owned runtime for Sage-A1.5 GGUF on Windows 11 x64 and the
-RTX 2080 Ti 22GB (SM75), with selected NInfer-derived CUDA operations.
+**A Strata-owned Sage-A1.5 GGUF runtime with selected NInfer CUDA operations.**
 
-**Experimental Windows implementation, built and tested on the target PC.**
-The IQ4_XS expert path has bounded GPU correctness and throughput evidence;
-broader release acceptance is incomplete and no downloadable qualified executable
-or 256K-context success is claimed.
+**Windows 11 x64** · **RTX 2080 Ti 22GB** · **CUDA SM75** · **Experimental**
 
-**Current scope: Strata + NInfer on normal SM75. Turing Unlock is deferred**
-by the project owner; it is not a dependency of this release. Preserve its
-research for a later phase. See the [active roadmap](docs/ROADMAP.md).
+[Run the IQ4_XS profile](docs/IQ4XS_SETUP.md) · [繁體中文教學](docs/IQ4XS_SETUP_ZH_HK.md) · [Compare the evidence](docs/ABCD_COMPARISON_2026-10-30.md) · [Roadmap](docs/ROADMAP.md)
+
+| Start here | What the evidence shows |
+| --- | --- |
+| **Measured profile** | Sage-A1.5 IQ4_XS on target hardware, with **32K configured capacity** and bounded GPU checks. |
+| **Benchmark comparisons** | [Methodology](docs/METHODOLOGY_AND_RESULTS.md) separates kernel, graph, and draft effects. Standalone NInfer is not measured with this exact model. |
+| **Release scope** | Normal SM75, with no unlock dependency. No qualified downloadable executable or verified 256K context. |
 
 The current measured target is **Sage-A1.5 IQ4_XS, 32K configured capacity**.
 The original Q4_K_M model lock cannot qualify a different IQ4_XS file.
